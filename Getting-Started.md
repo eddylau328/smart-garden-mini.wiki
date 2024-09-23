@@ -12,11 +12,15 @@ Download and install the Arduino IDE from the [Arduino Home Page](https://www.ar
 
 Open Arduino IDE, go to **File > Preferences** 
 
-![arduino-setup-step2.png](arduino-setup-step2.png)
+![arduino-setup-step2.png](
+![image](https://github.com/user-attachments/assets/e648efc3-d69a-4e74-a1f6-06b741241da5)
+)
 
 Enter [`https://dl.espressif.com/dl/package_esp32_index.json`](https://dl.espressif.com/dl/package_esp32_index.json) into the “Additional Board Manager URLs” field as shown in the figure below. Then, click the “OK” button:
 
-![arduino-setup-step3.png](arduino-setup-step3.png)
+![arduino-setup-step3.png](
+![image](https://github.com/user-attachments/assets/ecbd32c2-d785-4411-8f7d-7339ecbdcbca)
+)
 
 Open the Boards Manager. Go to **Tools > Board > Boards Manager…**
 
